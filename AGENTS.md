@@ -14,13 +14,14 @@ The distributed files live in `layouts/`, `mods/agent-board/` and `keys.json`. T
 The script’s footer contains a gzip archive of those same seven files. After changing one, stage the source files and rebuild the footer from the Git index on macOS:
 
 ```sh
-git add -- keys.json layouts mods/agent-board
+assets=(keys.json layouts/liquid-glass.{json,svg} mods/agent-board/{mod.json,main.js,data.js,projects.js})
+git add -- "${assets[@]}"
 (
   set -e
   set -o pipefail
   sed '/^# BEGIN EMBEDDED LAYOUT$/,$d' install.sh
   printf '%s\n' '# BEGIN EMBEDDED LAYOUT'
-  git archive --format=tar.gz --mtime=2000-01-01T00:00:00Z "$(git write-tree)" -- keys.json layouts mods/agent-board |
+  git archive --format=tar.gz --mtime=2000-01-01T00:00:00Z "$(git write-tree)" -- "${assets[@]}" |
     /usr/bin/base64 -b 76 | sed 's/^/# /'
 ) > install.sh.new && chmod +x install.sh.new && mv install.sh.new install.sh
 ```
