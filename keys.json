@@ -1,0 +1,25 @@
+{
+  "layout:liquid-glass": {
+    "cmd-b": "layout.toggle:agent-board",
+    "cmd-alt-1": "agent-board.jump-1",
+    "cmd-alt-2": "agent-board.jump-2",
+    "cmd-alt-3": "agent-board.jump-3",
+    "cmd-alt-4": "agent-board.jump-4",
+    "cmd-alt-5": "agent-board.jump-5",
+    "cmd-alt-6": "agent-board.jump-6",
+    "cmd-alt-7": "agent-board.jump-7",
+    "cmd-alt-8": "agent-board.jump-8",
+    "cmd-alt-9": "agent-board.jump-9",
+    "cmd-ctrl-1": "agent-board.group-1",
+    "cmd-ctrl-2": "agent-board.group-2",
+    "cmd-ctrl-3": "agent-board.group-3",
+    "cmd-ctrl-4": "agent-board.group-4",
+    "cmd-ctrl-5": "agent-board.group-5",
+    "cmd-ctrl-6": "agent-board.group-6",
+    "cmd-ctrl-7": "agent-board.group-7",
+    "cmd-ctrl-8": "agent-board.group-8",
+    "cmd-ctrl-9": "agent-board.group-9",
+    "cmd-ctrl-0": "agent-board.group-other",
+    "cmd-shift-b": "layout.toggle:sidebar"
+  }
+}
